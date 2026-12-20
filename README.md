@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Breadcrumb — Winter Road-Trip Safety PWA
 
 Breadcrumb is a plain-language, offline-ready winter road-trip safety app built with **Next.js (App Router)**, **Tailwind CSS**, **Leaflet + OpenStreetMap**, **Open-Meteo**, **Supabase**, and **Google Gemini**.
@@ -56,3 +57,6 @@ NEXT_PUBLIC_ORS_KEY=your-ors-api-key
 4. **Simulate Missed Check-In**: Ensure **Demo Mode: ON** and tap **Fast-forward 2 hours**. The trip escalates immediately and auto-generates the Rescue Packet.
 5. **Rescue Packet (`/rescue-packet`)**: View the map pin, GPS coordinates, Survival Clock, and Gemini/template summaries for responders, family, and medical needs. Test **Copy**, **Print / Save PDF**, or **WhatsApp / SMS**.
 6. **Responder View (`/responder`)**: See the escalated trip sorted at the top by urgency alongside seeded silent trips, open its Rescue Packet, and tap **Mark Help Dispatched**.
+=======
+# Breadcrumb---A-winter-road-trip-safety-app
+>>>>>>> c2e6c031c7ec7ef9b4467be77e74b822e0122f88
